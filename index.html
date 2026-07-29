@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="container">
+    <h1 id="heading">Strong Password Generator</h1>
+    <p id="p1" class="data" >Enter Characters</p>
+    <input id="length" class="data" value="8" type="text">
+
+<p id="choice">Choose at least 2!</p>
+
+<div class="click">
+    <input class="check" type="checkbox" id="Lowercase">
+    <label for="Lowercase">Lowercase</label>
+</div>
+
+<div class="click">
+    <input class="check"  type="checkbox" id="Uppercase">
+    <label for="Uppercase">Uppercase</label>
+</div>
+
+<div class="click">
+    <input class="check" type="checkbox" id="Number">
+    <label for="Number">Number</label>
+</div>
+
+<div class="click">
+    <input class="check" type="checkbox" id="SpecialCharacter">
+    <label for="SpecialCharacter">Special Character</label>
+</div>
+     <p id="pass">Password:</p>
+    <div class="data"  id="Password"></div>
+    <button id="copy">Copy</button>
+    <button class="data" id="button">Generate</button>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
